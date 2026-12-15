@@ -2,8 +2,17 @@
   "pair": "LXON/WETH",
   "chain": 724,
   "maker": "lxon-mm-724",
-  "fair": null,
-  "ts": 1797335098504,
+  "fair": {
+    "pair": "LXON/WETH",
+    "price": 0.0019102789175055696,
+    "volatilityBps": 0,
+    "confidence": 0.5367853494655441,
+    "stale": false,
+    "venuesUsed": 2,
+    "dispersionBps": 9.741098790084193,
+    "ts": 1797335166772
+  },
+  "ts": 1797335186895,
   "bids": [],
   "asks": []
 }
