@@ -1,0 +1,51 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "LXON MM — Chain 724 Quote API",
+    "version": "0.1.0",
+    "description": "Signed, expiring, settlement-agnostic quotes for LXON/WETH on chain 724. Quotes settle atomically on-chain via OTCDesk 0xf4a198148C109352722D58a45f2B7b1E384Ab4A6. Live book snapshot mirrored to book.json (<=60s); real-time endpoints served on localhost:8917 and the public tunnel."
+  },
+  "servers": [
+    { "url": "https://demon723.github.io/lxon-mm-book", "description": "Static mirror (book.json snapshot <=60s)" }
+  ],
+  "paths": {
+    "/book.json": {
+      "get": {
+        "summary": "Order book snapshot",
+        "responses": { "200": { "description": "{pair, chain, maker, fair, ts, bids[], asks[]} — quotes are ed25519-signed SignedQuote objects" } }
+      }
+    },
+    "/verify.html": {
+      "get": { "summary": "Browser-based quote signature verifier (no server call)" }
+    },
+    "/evidence.html": {
+      "get": { "summary": "Chain-724 listing evidence pack" }
+    },
+    "/book": {
+      "get": {
+        "summary": "Real-time order book (book API, not the static mirror)",
+        "responses": { "200": { "description": "Same schema as book.json, fresh" } }
+      }
+    },
+    "/stats": {
+      "get": {
+        "summary": "Fill statistics",
+        "responses": { "200": { "description": "{quotesPublished, openQuotes, totalFills, settled, failed, bySettlementMode, uniqueCounterparties, firstFill, lastFill}" } }
+      }
+    },
+    "/verify": {
+      "get": {
+        "summary": "Verify a signed quote server-side",
+        "parameters": [{ "name": "quote", "in": "query", "required": true, "schema": { "type": "string" }, "description": "URL-encoded signed quote JSON" }],
+        "responses": { "200": { "description": "{ok, valid, quoteId}" } }
+      }
+    },
+    "/hit": {
+      "post": {
+        "summary": "Submit a fill against a quote (atomic_desk returns ready-to-sign fill() calldata)",
+        "requestBody": { "content": { "application/json": { "schema": { "type": "object", "properties": { "quoteId": { "type": "string" }, "size": { "type": "number" }, "settlementMode": { "type": "string", "enum": ["atomic_desk", "evm_transfer"] }, "counterparty": { "type": "string" } } } } } },
+        "responses": { "200": { "description": "Fill result or unsigned transaction calldata for the taker to sign" } }
+      }
+    }
+  }
+}

@@ -48,7 +48,8 @@
 <table>
 <tr><th>Component</th><th>Evidence</th></tr>
 <tr><td>Public order book</td><td><a href="https://demon723.github.io/lxon-mm-book/">dashboard</a> · <a href="https://demon723.github.io/lxon-mm-book/book.json">book.json</a> (≤60 s snapshot) · ed25519-signed quotes, ~30 s TTL</td></tr>
-<tr><td>Quote verification</td><td><code>GET /verify?quote=&lt;urlencoded signed quote&gt;</code> on the book API — anyone can verify our ed25519 signatures; live endpoint via the tunnel, code in market-maker/</td></tr>
+<tr><td>Quote verification</td><td><a href="verify.html">verify.html</a> — client-side ed25519 check, no server trust; API: <code>GET /verify?quote=&lt;urlencoded signed quote&gt;</code></td></tr>
+<tr><td>API spec</td><td><a href="openapi.json">openapi.json</a> — OpenAPI 3.0 for the quote/book/hit/verify/stats endpoints</td></tr>
 <tr><td>Fill statistics</td><td><code>GET /stats</code> — fill counts by settlement mode, settled/failed, unique counterparties, first/last fill timestamps</td></tr>
 <tr><td>MM core package</td><td><code>lxon-mm-core</code> — quote engine source in <code>apps/lxon-blockchain/market-maker/packages/mm-core</code> (npm publish pending registry account)</td></tr>
 <tr><td>Atomic settlement</td><td>OTCDesk <code>fill()</code> — payment pull + inventory release in one transaction, no trust window</td></tr>

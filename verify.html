@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify LXON MM Quote</title>
+<style>
+  body { font-family: ui-monospace, Menlo, monospace; background: #0d1117; color: #c9d1d9; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.1rem; color: #58a6ff; }
+  textarea { width: 100%; height: 10rem; background: #161b22; color: #c9d1d9; border: 1px solid #30363d; border-radius: 6px; padding: 8px; font-family: inherit; font-size: .8rem; }
+  button { background: #238636; color: #fff; border: 0; border-radius: 6px; padding: 8px 18px; font-family: inherit; cursor: pointer; margin-top: .6rem; }
+  #result { margin-top: 1rem; font-size: 1rem; font-weight: bold; }
+  .ok { color: #3fb950; } .bad { color: #f85149; } .meta { color: #8b949e; font-size: .8rem; }
+  a { color: #58a6ff; }
+</style>
+</head>
+<body>
+<h1>Verify an LXON MM signed quote</h1>
+<p class="meta">Ed25519 signature over canonical JSON — verified entirely in your browser, no server involved. Get a live quote from <a href="book.json">book.json</a> or the book API.</p>
+<textarea id="q" placeholder='Paste a signed quote JSON here, e.g. {"quoteId":"q_LXONWETH_11",...,"pubkey":"...","signature":"..."}'></textarea>
+<br><button onclick="verify()">Verify</button>
+<div id="result"></div>
+<div class="meta" id="detail"></div>
+<script>
+// Must match canonicalize() in mm-core.ts exactly.
+function canonicalize(v) {
+  if (v === null || typeof v !== 'object') return JSON.stringify(v);
+  if (Array.isArray(v)) return '[' + v.map(canonicalize).join(',') + ']';
+  return '{' + Object.keys(v).sort()
+    .map(k => JSON.stringify(k) + ':' + canonicalize(v[k])).join(',') + '}';
+}
+function b64ToBytes(b64) {
+  const bin = atob(b64); const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+async function verify() {
+  const el = document.getElementById('result'), d = document.getElementById('detail');
+  el.textContent = ''; d.textContent = '';
+  let q;
+  try { q = JSON.parse(document.getElementById('q').value); }
+  catch { el.className = 'bad'; el.textContent = 'INVALID — not JSON'; return; }
+  const { signature, pubkey, ...rest } = q;
+  if (!signature || !pubkey) { el.className = 'bad'; el.textContent = 'INVALID — missing signature/pubkey'; return; }
+  try {
+    // SPKI DER for Ed25519 has a fixed 12-byte header; raw key is the last 32 bytes.
+    const der = b64ToBytes(pubkey);
+    const raw = der.length === 44 ? der.slice(12) : der;
+    const key = await crypto.subtle.importKey('raw', raw, 'Ed25519', false, ['verify']);
+    const ok = await crypto.subtle.verify('Ed25519', key,
+      b64ToBytes(signature), new TextEncoder().encode(canonicalize(rest)));
+    el.className = ok ? 'ok' : 'bad';
+    el.textContent = ok ? 'VALID — signature verifies' : 'INVALID — signature does not match';
+    d.textContent = `quoteId: ${q.quoteId ?? '?'} · side: ${q.side ?? '?'} · pair: ${q.pair ?? '?'} · price: ${q.price ?? '?'} · expiresAt: ${q.expiresAt ? new Date(q.expiresAt).toISOString() : '?'}`;
+  } catch (e) {
+    el.className = 'bad'; el.textContent = 'ERROR — ' + e.message;
+  }
+}
+</script>
+</body>
+</html>
