@@ -47,7 +47,7 @@
 <h2>3. Trading infrastructure (live, verifiable)</h2>
 <table>
 <tr><th>Component</th><th>Evidence</th></tr>
-<tr><td>Public order book</td><td><a href="https://demon723.github.io/lxon-mm-book/">dashboard</a> · <a href="https://demon723.github.io/lxon-mm-book/book.json">book.json</a> (≤60 s snapshot) · ed25519-signed quotes, ~30 s TTL</td></tr>
+<tr><td>Public order book</td><td><b><a href="https://www.lxon.in/mm/book">www.lxon.in/mm/book</a></b> — real-time, official domain · <a href="https://demon723.github.io/lxon-mm-book/">dashboard</a> · <a href="https://demon723.github.io/lxon-mm-book/book.json">book.json</a> (≤60 s snapshot) · ed25519-signed quotes, ~30 s TTL</td></tr>
 <tr><td>Quote verification</td><td><a href="verify.html">verify.html</a> — client-side ed25519 check, no server trust; API: <code>GET /verify?quote=&lt;urlencoded signed quote&gt;</code></td></tr>
 <tr><td>API spec</td><td><a href="openapi.json">openapi.json</a> — OpenAPI 3.0 for the quote/book/hit/verify/stats endpoints</td></tr>
 <tr><td>Fill statistics</td><td><code>GET /stats</code> — fill counts by settlement mode, settled/failed, unique counterparties, first/last fill timestamps</td></tr>
