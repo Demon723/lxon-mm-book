@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LXON MM — Chain 724 Order Book</title>
+<style>
+  body { font-family: ui-monospace, Menlo, monospace; background: #0d1117; color: #c9d1d9; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.1rem; color: #58a6ff; }
+  .meta { color: #8b949e; font-size: .8rem; margin-bottom: 1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  th { text-align: left; color: #8b949e; font-weight: normal; border-bottom: 1px solid #30363d; padding: 4px 8px; }
+  td { padding: 4px 8px; border-bottom: 1px solid #21262d; }
+  .bid { color: #3fb950; } .ask { color: #f85149; }
+  .fair { font-size: 1.4rem; color: #e6edf3; margin: .8rem 0; }
+  .warn { color: #d29922; font-size: .8rem; }
+  a { color: #58a6ff; }
+</style>
+</head>
+<body>
+<h1>LXON/WETH — market maker order book</h1>
+<div class="meta">chain 724 · atomic settlement via OTCDesk <code>0xf4a198148C109352722D58a45f2B7b1E384Ab4A6</code> · raw JSON: <a href="book.json">book.json</a></div>
+<div class="fair" id="fair">loading…</div>
+<div class="meta" id="meta"></div>
+<h3 style="color:#3fb950">Bids (MM buys LXON)</h3>
+<table><thead><tr><th>price (WETH/LXON)</th><th>size (LXON)</th><th>quote</th></tr></thead><tbody id="bids"></tbody></table>
+<h3 style="color:#f85149">Asks (MM sells LXON)</h3>
+<table><thead><tr><th>price (WETH/LXON)</th><th>size (LXON)</th><th>quote</th></tr></thead><tbody id="asks"></tbody></table>
+<div class="warn" id="warn"></div>
+<script>
+async function load() {
+  try {
+    const b = await (await fetch('book.json?_=' + Date.now(), { cache: 'no-store' })).json();
+    document.getElementById('fair').textContent =
+      b.fair ? `fair ${b.fair.price} WETH/LXON · confidence ${b.fair.confidence}` : 'no fair price yet';
+    const ageMin = ((Date.now() - b.ts) / 60000).toFixed(1);
+    document.getElementById('meta').textContent =
+      `snapshot ${ageMin} min old · updated ${new Date(b.ts).toISOString()} · maker ${b.maker}`;
+    const row = q => `<tr><td>${q.price}</td><td>${q.size}</td><td>${q.quoteId}</td></tr>`;
+    document.getElementById('bids').innerHTML = (b.bids || []).map(row).join('') || '<tr><td colspan=3>—</td></tr>';
+    document.getElementById('asks').innerHTML = (b.asks || []).map(row).join('') || '<tr><td colspan=3>—</td></tr>';
+    document.getElementById('warn').textContent = ageMin > 5 ? 'book may be stale — MM offline?' : '';
+  } catch (e) {
+    document.getElementById('fair').textContent = 'book unavailable';
+  }
+}
+load(); setInterval(load, 30000);
+</script>
+</body>
+</html>
