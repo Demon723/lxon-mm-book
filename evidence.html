@@ -48,6 +48,9 @@
 <table>
 <tr><th>Component</th><th>Evidence</th></tr>
 <tr><td>Public order book</td><td><a href="https://demon723.github.io/lxon-mm-book/">dashboard</a> · <a href="https://demon723.github.io/lxon-mm-book/book.json">book.json</a> (≤60 s snapshot) · ed25519-signed quotes, ~30 s TTL</td></tr>
+<tr><td>Quote verification</td><td><code>GET /verify?quote=&lt;urlencoded signed quote&gt;</code> on the book API — anyone can verify our ed25519 signatures; live endpoint via the tunnel, code in market-maker/</td></tr>
+<tr><td>Fill statistics</td><td><code>GET /stats</code> — fill counts by settlement mode, settled/failed, unique counterparties, first/last fill timestamps</td></tr>
+<tr><td>MM core package</td><td><code>lxon-mm-core</code> — quote engine source in <code>apps/lxon-blockchain/market-maker/packages/mm-core</code> (npm publish pending registry account)</td></tr>
 <tr><td>Atomic settlement</td><td>OTCDesk <code>fill()</code> — payment pull + inventory release in one transaction, no trust window</td></tr>
 <tr><td>Verified fill (taker sells LXON)</td><td><a class="mono" href="https://explorer.lxon.in/tx/0xdcfd5227">0xdcfd5227…</a> @ block 727,644 — 0.5 LXON → 0.00095471 WETH</td></tr>
 <tr><td>Verified fill (taker buys LXON)</td><td><a class="mono" href="https://explorer.lxon.in/tx/0xf492a029">0xf492a029…</a> @ block 727,674 — paid 0.00191114 WETH → 1 LXON</td></tr>
