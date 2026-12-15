@@ -43,7 +43,7 @@
     "/hit": {
       "post": {
         "summary": "Submit a fill against a quote (atomic_desk returns ready-to-sign fill() calldata)",
-        "requestBody": { "content": { "application/json": { "schema": { "type": "object", "properties": { "quoteId": { "type": "string" }, "size": { "type": "number" }, "settlementMode": { "type": "string", "enum": ["atomic_desk", "evm_transfer"] }, "counterparty": { "type": "string" } } } } } },
+        "requestBody": { "content": { "application/json": { "schema": { "type": "object", "properties": { "quoteId": { "type": "string" }, "size": { "type": "number" }, "settlementMode": { "type": "string", "enum": ["atomic_desk", "evm_transfer", "sandbox"], "description": "sandbox simulates a fill with no funds moved — for integration testing" }, "counterparty": { "type": "string" } } } } } },
         "responses": { "200": { "description": "Fill result or unsigned transaction calldata for the taker to sign" } }
       }
     }
