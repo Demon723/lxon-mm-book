@@ -5,14 +5,136 @@
   "fair": {
     "pair": "LXON/WETH",
     "price": 0.001891773709409078,
-    "volatilityBps": 0.37725094646297724,
+    "volatilityBps": 0.0012537154511120371,
     "confidence": 0.537416761748625,
     "stale": false,
     "venuesUsed": 2,
     "dispersionBps": 9.693742868853128,
-    "ts": 1797503479509
+    "ts": 1797503544832
   },
-  "ts": 1797503482321,
-  "bids": [],
-  "asks": []
+  "ts": 1797503545278,
+  "bids": [
+    {
+      "quoteId": "q_LXONWETH_3581",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "buy",
+      "price": 0.00188789,
+      "size": 2.25,
+      "minSize": 0.1,
+      "expiresAt": 1797503547401,
+      "seq": 3581,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797503517401,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "B53Y33OxdqwBKv/J6xSQJly88i41qVIJrIdfon+QTD0aSlG9Asga35iR9TgDtbWyBHSCPolzDlIIFq29fWqACw=="
+    },
+    {
+      "quoteId": "q_LXONWETH_3579",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "buy",
+      "price": 0.0018894,
+      "size": 1.5,
+      "minSize": 0.1,
+      "expiresAt": 1797503547401,
+      "seq": 3579,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797503517401,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "EoktsLU0Q1skRMBcF2T9RuPHZl1w5rRWmiDAAomBI1ddH35pC5GaT7ZOLiQYUsSDlxuJxb1zPOY1vJBtualsBQ=="
+    },
+    {
+      "quoteId": "q_LXONWETH_3577",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "buy",
+      "price": 0.00189092,
+      "size": 1,
+      "minSize": 0.1,
+      "expiresAt": 1797503547401,
+      "seq": 3577,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797503517401,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "B4TmXzHVBoQeUOgWtpHOuPoSR502wzMFdM0MM6ZURG40MoLaFW9WyUvZotiXslu9Wqy6lzmBIZn9J6Ia4AkbCA=="
+    }
+  ],
+  "asks": [
+    {
+      "quoteId": "q_LXONWETH_3578",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "sell",
+      "price": 0.00189263,
+      "size": 1,
+      "minSize": 0.1,
+      "expiresAt": 1797503547401,
+      "seq": 3578,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797503517401,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "G7XyVQnHC4Pwer0RoIvB7OiXHi3XhjJ6nuifFSYzN4dK7HRHG3tfjbBibNgNpQBDVhtXXNWgvFbpBn6iooAbCw=="
+    },
+    {
+      "quoteId": "q_LXONWETH_3580",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "sell",
+      "price": 0.00189414,
+      "size": 1.5,
+      "minSize": 0.1,
+      "expiresAt": 1797503547401,
+      "seq": 3580,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797503517401,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "psaqAC5phlG7bAmkI2MqC35k5tObfOv3zk+2kdXv2cvfaqXSDBhZsgSeWPr41TGinyz09fiBGiqemkbeYa0GBg=="
+    },
+    {
+      "quoteId": "q_LXONWETH_3582",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "sell",
+      "price": 0.00189566,
+      "size": 2.25,
+      "minSize": 0.1,
+      "expiresAt": 1797503547401,
+      "seq": 3582,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797503517401,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "iuDshokeHBRWpYpLeCHNL552JnLqG28vmkKwbkFMQZ49Wf0g+iZsy0w4KlLX58uXzAXz/JOPrVaPTjr7OdWkBg=="
+    }
+  ]
 }
