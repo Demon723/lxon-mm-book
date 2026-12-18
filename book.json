@@ -2,8 +2,139 @@
   "pair": "LXON/WETH",
   "chain": 724,
   "maker": "lxon-mm-724",
-  "fair": null,
-  "ts": 1797552011328,
-  "bids": [],
-  "asks": []
+  "fair": {
+    "pair": "LXON/WETH",
+    "price": 0.001891773709409078,
+    "volatilityBps": 0,
+    "confidence": 0.537416761748625,
+    "stale": false,
+    "venuesUsed": 2,
+    "dispersionBps": 9.693742868853128,
+    "ts": 1797552070595
+  },
+  "ts": 1797552071583,
+  "bids": [
+    {
+      "quoteId": "q_LXONWETH_5",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "buy",
+      "price": 0.0018879,
+      "size": 2.25,
+      "minSize": 0.1,
+      "expiresAt": 1797552072058,
+      "seq": 5,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797552042058,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "13wWQQA9iKw0Lca0RmJrNHfoBImEXyyalyQQLZemViJut9RTCO7B1bimoh8aZ7Lrg9r+aK4C1BBHcd5qYhyBDg=="
+    },
+    {
+      "quoteId": "q_LXONWETH_3",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "buy",
+      "price": 0.00188941,
+      "size": 1.5,
+      "minSize": 0.1,
+      "expiresAt": 1797552072058,
+      "seq": 3,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797552042058,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "7VAVwbl+94YFw5+EN1kNS1AinHYdUNIn5ZIaTLf0pNs34e1x6lqeadY0nGu1b7QKq6hRCGoeIQYv3b/j2Rl2BA=="
+    },
+    {
+      "quoteId": "q_LXONWETH_1",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "buy",
+      "price": 0.00189092,
+      "size": 1,
+      "minSize": 0.1,
+      "expiresAt": 1797552072058,
+      "seq": 1,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797552042058,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "hEqicVoUuq182vD918XPvflKSypFz4iAhYhmC+rUm2+fLTmFnI3ciyZTKeaMsYgifiAvc3y5iRjomG9xWin3Bg=="
+    }
+  ],
+  "asks": [
+    {
+      "quoteId": "q_LXONWETH_2",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "sell",
+      "price": 0.00189263,
+      "size": 1,
+      "minSize": 0.1,
+      "expiresAt": 1797552072058,
+      "seq": 2,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797552042058,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "hDNa0+VKhh6SUS7BxLl59qi/6a9pOSfBEsu/W+jG//9aDR6ruqGuxTUEkxUl7ap0zC55EZlJ1m8ZNvD3fZFlDg=="
+    },
+    {
+      "quoteId": "q_LXONWETH_4",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "sell",
+      "price": 0.00189414,
+      "size": 1.5,
+      "minSize": 0.1,
+      "expiresAt": 1797552072058,
+      "seq": 4,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797552042058,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "Hs63+eQvOTXxI1tcDt0nmvhNlMYdQ2BsoHd5QkZLUdRKK5lDPScVqBFx9ofq5e1Xnkbje9Fh8NL7nT6vfoYcCw=="
+    },
+    {
+      "quoteId": "q_LXONWETH_6",
+      "makerId": "lxon-mm-724",
+      "pair": "LXON/WETH",
+      "side": "sell",
+      "price": 0.00189565,
+      "size": 2.25,
+      "minSize": 0.1,
+      "expiresAt": 1797552072058,
+      "seq": 6,
+      "settlementModes": [
+        "atomic_desk",
+        "evm_transfer",
+        "sandbox"
+      ],
+      "inventoryBucket": "lxon_weth",
+      "ts": 1797552042058,
+      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
+      "signature": "CsOMmlstcGlITljFxAzrs3T43ghGOzuvfuWzuy6tw2Sg+RHQlfMNE44gD2vHkBoYHt1kJmS8Mll7v952kx3uCA=="
+    }
+  ]
 }
