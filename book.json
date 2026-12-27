@@ -5,136 +5,14 @@
   "fair": {
     "pair": "LXON/WETH",
     "price": 0.0018555613428451023,
-    "volatilityBps": 2.5682799807944154e-74,
+    "volatilityBps": 1.7696104190488195e-75,
     "confidence": 0.538661346164687,
     "stale": false,
     "venuesUsed": 2,
     "dispersionBps": 9.600399037648474,
-    "ts": 1798369373683
+    "ts": 1798369406295
   },
-  "ts": 1798369373823,
-  "bids": [
-    {
-      "quoteId": "q_LXONWETH_1013",
-      "makerId": "lxon-mm-724",
-      "pair": "LXON/WETH",
-      "side": "buy",
-      "price": 0.00185176,
-      "size": 2.25,
-      "minSize": 0.1,
-      "expiresAt": 1798369377083,
-      "seq": 1013,
-      "settlementModes": [
-        "atomic_desk",
-        "evm_transfer",
-        "sandbox"
-      ],
-      "inventoryBucket": "lxon_weth",
-      "ts": 1798369347083,
-      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "0Z2bwc2N92I/+uzvUE+LOydUmacN/aZyd4R/50qf9o3H7Bclj/tWC8qsGgvMlTYjKbQYs8C88RhGJfDDiJJIAg=="
-    },
-    {
-      "quoteId": "q_LXONWETH_1011",
-      "makerId": "lxon-mm-724",
-      "pair": "LXON/WETH",
-      "side": "buy",
-      "price": 0.00185324,
-      "size": 1.5,
-      "minSize": 0.1,
-      "expiresAt": 1798369377083,
-      "seq": 1011,
-      "settlementModes": [
-        "atomic_desk",
-        "evm_transfer",
-        "sandbox"
-      ],
-      "inventoryBucket": "lxon_weth",
-      "ts": 1798369347083,
-      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "9Z05ikCzuIV5Zk7ciXgFBU9qmmsR6yKhch5DazujkchA+4G9OZKT3bOVtbyrXUIIHbchynqQguV3FCdUO/0+Bw=="
-    },
-    {
-      "quoteId": "q_LXONWETH_1009",
-      "makerId": "lxon-mm-724",
-      "pair": "LXON/WETH",
-      "side": "buy",
-      "price": 0.00185473,
-      "size": 1,
-      "minSize": 0.1,
-      "expiresAt": 1798369377083,
-      "seq": 1009,
-      "settlementModes": [
-        "atomic_desk",
-        "evm_transfer",
-        "sandbox"
-      ],
-      "inventoryBucket": "lxon_weth",
-      "ts": 1798369347083,
-      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "//lH1FVSCZC/vWq/XZsnOANcRASM/+c3X9Bqq69/uhJTdwol6i0qimWxcOxUfmVHZ8j1QrL7/uwMg77LMyVXBQ=="
-    }
-  ],
-  "asks": [
-    {
-      "quoteId": "q_LXONWETH_1010",
-      "makerId": "lxon-mm-724",
-      "pair": "LXON/WETH",
-      "side": "sell",
-      "price": 0.0018564,
-      "size": 1,
-      "minSize": 0.1,
-      "expiresAt": 1798369377083,
-      "seq": 1010,
-      "settlementModes": [
-        "atomic_desk",
-        "evm_transfer",
-        "sandbox"
-      ],
-      "inventoryBucket": "lxon_weth",
-      "ts": 1798369347083,
-      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "TcCPlZPiiKr22Bp210EGfSAErUUn3hFa+qgELDC5/3pNNnAJEK1WYLWCsYyhT9/Q+cbloplqlmA/UgHH3LGRCw=="
-    },
-    {
-      "quoteId": "q_LXONWETH_1012",
-      "makerId": "lxon-mm-724",
-      "pair": "LXON/WETH",
-      "side": "sell",
-      "price": 0.00185788,
-      "size": 1.5,
-      "minSize": 0.1,
-      "expiresAt": 1798369377083,
-      "seq": 1012,
-      "settlementModes": [
-        "atomic_desk",
-        "evm_transfer",
-        "sandbox"
-      ],
-      "inventoryBucket": "lxon_weth",
-      "ts": 1798369347083,
-      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "lX+WDJ5gHl+H8CuCudoQrbJNiz4we1gS4R8Im5a3Y3Ld3O56vXy0AUiWRevkxpIRVisxCynY9yMIp/+Cgy/EBQ=="
-    },
-    {
-      "quoteId": "q_LXONWETH_1014",
-      "makerId": "lxon-mm-724",
-      "pair": "LXON/WETH",
-      "side": "sell",
-      "price": 0.00185937,
-      "size": 2.25,
-      "minSize": 0.1,
-      "expiresAt": 1798369377083,
-      "seq": 1014,
-      "settlementModes": [
-        "atomic_desk",
-        "evm_transfer",
-        "sandbox"
-      ],
-      "inventoryBucket": "lxon_weth",
-      "ts": 1798369347083,
-      "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "Ls7B5nKJ9MRKE9ZwCSRX9m+NdY+QAExBI2gvGYuxoC8RMUzUSFuJPNidss6x0JivLDZfLP4/zWztZYOm4lScAA=="
-    }
-  ]
+  "ts": 1798369437948,
+  "bids": [],
+  "asks": []
 }
