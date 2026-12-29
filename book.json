@@ -10,131 +10,131 @@
     "stale": false,
     "venuesUsed": 2,
     "dispersionBps": 9.600399037648474,
-    "ts": 1798575252402
+    "ts": 1798575321568
   },
-  "ts": 1798575258312,
+  "ts": 1798575327491,
   "bids": [
     {
-      "quoteId": "q_LXONWETH_1121",
+      "quoteId": "q_LXONWETH_1133",
       "makerId": "lxon-mm-724",
       "pair": "LXON/WETH",
       "side": "buy",
       "price": 0.00185176,
       "size": 2.25,
       "minSize": 0.1,
-      "expiresAt": 1798575266473,
-      "seq": 1121,
+      "expiresAt": 1798575335502,
+      "seq": 1133,
       "settlementModes": [
         "atomic_desk",
         "evm_transfer",
         "sandbox"
       ],
       "inventoryBucket": "lxon_weth",
-      "ts": 1798575236473,
+      "ts": 1798575305502,
       "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "URImbVcoHpE5eBE8BhQDRE+89462F5WX7Uw7vQO80xaF9A13N0VMq/JFJ/wmy9uPo47yOuwAvfI79emgyj80DQ=="
+      "signature": "iFh0NKa2HLC3WsID7LmQQxZ60164Rf02OR+lRgbzzhufMO/G5/XyMClEHNAL7VJbhGR9ym1yQ5g+kvI8+LtdDQ=="
     },
     {
-      "quoteId": "q_LXONWETH_1119",
+      "quoteId": "q_LXONWETH_1131",
       "makerId": "lxon-mm-724",
       "pair": "LXON/WETH",
       "side": "buy",
       "price": 0.00185324,
       "size": 1.5,
       "minSize": 0.1,
-      "expiresAt": 1798575266473,
-      "seq": 1119,
+      "expiresAt": 1798575335502,
+      "seq": 1131,
       "settlementModes": [
         "atomic_desk",
         "evm_transfer",
         "sandbox"
       ],
       "inventoryBucket": "lxon_weth",
-      "ts": 1798575236473,
+      "ts": 1798575305502,
       "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "iHO3zdBwP1At8uau8iL+UUzUxJODgluzER+txq/KSQQwmDnd4vpuo7WLaRJtyuTeO7weme0C0JSY44tVK5cYAQ=="
+      "signature": "FI2MyJfpqXSd0ualall2BwH3knhWV5MzMxB8VOe+gOSs+r2qjNji4ViR8UPW73WEasQfW61hBheAL0gE4Id0Dg=="
     },
     {
-      "quoteId": "q_LXONWETH_1117",
+      "quoteId": "q_LXONWETH_1129",
       "makerId": "lxon-mm-724",
       "pair": "LXON/WETH",
       "side": "buy",
       "price": 0.00185473,
       "size": 1,
       "minSize": 0.1,
-      "expiresAt": 1798575266473,
-      "seq": 1117,
+      "expiresAt": 1798575335502,
+      "seq": 1129,
       "settlementModes": [
         "atomic_desk",
         "evm_transfer",
         "sandbox"
       ],
       "inventoryBucket": "lxon_weth",
-      "ts": 1798575236473,
+      "ts": 1798575305502,
       "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "AWlYI8IaL5h4HdAf2TJqPX89rd+qClKMVBFtaN54U8gH2z0+6RGfYZv2EOm8D5IoVZY2/VyOytDz1Ef7722bAA=="
+      "signature": "2LKNvh5XPZiJRxc6/1jicHRCfrE8JGIoCb7xYmrJBXukxFlTYmWVni8V9nMgH7P0EnvZLmZ6JhxvbUNz/UKKDQ=="
     }
   ],
   "asks": [
     {
-      "quoteId": "q_LXONWETH_1118",
+      "quoteId": "q_LXONWETH_1130",
       "makerId": "lxon-mm-724",
       "pair": "LXON/WETH",
       "side": "sell",
       "price": 0.0018564,
       "size": 1,
       "minSize": 0.1,
-      "expiresAt": 1798575266473,
-      "seq": 1118,
+      "expiresAt": 1798575335502,
+      "seq": 1130,
       "settlementModes": [
         "atomic_desk",
         "evm_transfer",
         "sandbox"
       ],
       "inventoryBucket": "lxon_weth",
-      "ts": 1798575236473,
+      "ts": 1798575305502,
       "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "6hliZ1B3gEUJ6oMViCGVmqQTjpZHr37D4Iby9XOvDRy13dIWB6CnKM4wL8szALd2MKTdq3uykhKvm1DD+PmpBw=="
+      "signature": "k94unD5iXJXfcOqzbHByNy8qmuL1NrYLJY8+W3nmofBINec5U2AZeSfMSBSimqMuerbmsZk6SCMMiR1V3jd2Bg=="
     },
     {
-      "quoteId": "q_LXONWETH_1120",
+      "quoteId": "q_LXONWETH_1132",
       "makerId": "lxon-mm-724",
       "pair": "LXON/WETH",
       "side": "sell",
       "price": 0.00185788,
       "size": 1.5,
       "minSize": 0.1,
-      "expiresAt": 1798575266473,
-      "seq": 1120,
+      "expiresAt": 1798575335502,
+      "seq": 1132,
       "settlementModes": [
         "atomic_desk",
         "evm_transfer",
         "sandbox"
       ],
       "inventoryBucket": "lxon_weth",
-      "ts": 1798575236473,
+      "ts": 1798575305502,
       "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "btcwUUnQXEHOWNEMpGm4vkROLvmNZ3y1ubWSoiafiS09eYwNTKfSc+vnwN1WPXRJVcDVzQVvzOrzNe933H/4Ag=="
+      "signature": "gshftqKBYYzz/oIn2YosMjmY0VSPwVLrCkpG24vUd7h9IS4hHGUa1s/CXjqh5TcyRFfqZBuEr2Ar1ZkTeg6OBg=="
     },
     {
-      "quoteId": "q_LXONWETH_1122",
+      "quoteId": "q_LXONWETH_1134",
       "makerId": "lxon-mm-724",
       "pair": "LXON/WETH",
       "side": "sell",
       "price": 0.00185937,
       "size": 2.25,
       "minSize": 0.1,
-      "expiresAt": 1798575266473,
-      "seq": 1122,
+      "expiresAt": 1798575335502,
+      "seq": 1134,
       "settlementModes": [
         "atomic_desk",
         "evm_transfer",
         "sandbox"
       ],
       "inventoryBucket": "lxon_weth",
-      "ts": 1798575236473,
+      "ts": 1798575305502,
       "pubkey": "MCowBQYDK2VwAyEAsQZZydKVJN8Zjp6OovelOZino+18GOlG2NNAQoU2B8w=",
-      "signature": "8IHCLF45hbRUWthJhADYegTam7mqWBy43T51Qgccv+LeE+/PQCk4/vlOPInDkP9W+Dokdq3PX6+bqBXWhFG0Dw=="
+      "signature": "gvQP8dOmxjmhCRzheMAe1JQenDPGL4fLVqcCrFPrgTKGMi1WDWpK9Xf1ieOcYfNDcLKMioyASxpVeSy5MJftDw=="
     }
   ]
 }
